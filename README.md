@@ -15,7 +15,7 @@ Android app that matches computing students' skills to six tech career families.
 Campus cafeteria pre-ordering platform built with a teammate. Safaricom Daraja M-Pesa STK Push with automatic B2C refunds, Redis Lua scripts to prevent overselling, a real-time kitchen display over WebSockets, and 95 Jest tests.
 
 **[Strathmore Marketing Club website](https://www.strathmoremarketingclub.com)** · Next.js, Supabase
-The club's public site: membership, events, portfolio and team pages, with content managed in Supabase.
+Built the events pages (upcoming and past events) for the club's public site.
 
 ### Tech
 
