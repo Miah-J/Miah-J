@@ -1,10 +1,10 @@
-## Hi, I'm Nehemiah 👋
+## Hi, I'm Nehemiah
 
 Third-year Informatics and Computer Science student at **Strathmore University**, Nairobi.
 I like building software end to end: the app, the backend, the data and the deployment.
 
-🎯 **Looking for an 8-week industrial attachment in Nairobi from January 2027** in software development, mobile, backend or data.
-📫 nehemiahjoelwanjala@gmail.com · [LinkedIn](https://www.linkedin.com/in/nehemiah-wanjala)
+**Looking for an 8-week industrial attachment in Nairobi from January 2027** in software development, mobile, backend or data.
+Email: nehemiahjoelwanjala@gmail.com · [LinkedIn](https://www.linkedin.com/in/nehemiah-wanjala)
 
 ### What I've built
 
